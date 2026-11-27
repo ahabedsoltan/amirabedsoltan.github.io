@@ -13,6 +13,19 @@ sections:
       biography:
         style: 'text-align: justify; font-size: 0.8em;'
   - block: collection
+    id: publications
+    content:
+      title: Publications
+      text: 'Recent research on feature learning and neural network interpretability.'
+      filters:
+        folders:
+          - publication
+      count: 0
+    design:
+      view: date-title-summary
+      spacing:
+        padding: ['3rem', 0, '3rem', 0]
+  - block: collection
     content:
       filters:
         folders:
